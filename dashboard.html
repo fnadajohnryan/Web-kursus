@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web UKK-Fnada John Ryan</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <style>
+        body{
+            background-color: #1959d9;
+        }
+
+        footer {
+            margin-top: 20px;
+        }
+    </style>
+
+    <nav style="background-color: #000645" class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            <i class="bi bi-person fs-2 me-2"></i> 
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="#profile">Profile</a>
+                    <a class="nav-link text-white" href="#daftar">Daftar Sertifikasi</a>
+                    <a class="nav-link text-white" href="riwayat.html">Riwayat kursus</a>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+
+<section id="profile"></section>
+    <h1 class="text-white">Selamat Datang User</h1>
+
+    <h2 class="text-white" id="welcome"></h2>
+
+
+<h3 class="text-white">Profil Akun</h3>
+<div class="info text-white">
+<p>Nama : <span id="nama"></span></p>
+<p>Nomor Telepon: <span id="email"></span></p>
+<p>Password : <span id="password"></span></p>
+</div>
+</section>
+
+<br>
+<br>
+<br>
+<br>
+
+<section id="daftar" class="bg-satu">
+        <div class="container">
+            <div class="row">
+                <h2 class="text-center text-white">Daftar Sertifikasi </h2>
+                <!-- Card 1 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jwd.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Web Developer</b></h5>
+                            <p class="card-text">Harga:2.500.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                           <button class="btn btn-primary" onclick="daftarKursus('Junior Web Developer','Rp. 2.500.000','60 JP (10 Pertemuan)')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jgd.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Graphic Designer</b></h5>
+                            <p class="card-text">Harga:3.000.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                         <button class="btn btn-primary" onclick="daftarKursus('Junior Graphic Designer','Rp. 3.000.000','60 JP (10 Pertemuan)')">Daftar</button>    
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jna.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Network Administrator</b></h5>
+                            <p class="card-text">Harga:2.500.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary" onclick="daftarKursus('Junior Network Administrator','Rp. 2.500.000','60 JP (10 Pertemuan)')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jop.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Office Operator</b></h5>
+                            <p class="card-text">Harga:1.800.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary" onclick="daftarKursus('Junior Network Administrator','Rp. 1.800.000','60 JP (10 Pertemuan)')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer style="background-color: #000645;" class="text-white py-4">
+    <div class="container text-center">
+        <p class="mb-1">&copy; 2026 TECHNO PRENUER</p>
+        <p class="mb-0">SMK Dinamika Pembangunan 2 Jakarta</p>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/kursus.js"></script>
+
+</body>
+</html>

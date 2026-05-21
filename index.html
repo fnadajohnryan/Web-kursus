@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web UKK-Fnada John Ryan</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <nav style="background-color: #000645" class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            Techno Preneur
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="#beranda">Beranda</a>
+                    <a class="nav-link text-white" href="#tentangkami">Tentang Kami</a>
+                    <a class="nav-link text-white" href="#layanan">Daftar Sertifikasi</a>
+                    <a class="nav-link text-white" href="#kontak">Kontak</a>
+                    <a href="login.html" class="btn btn-primary text-dark">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="bg-satu">
+            <img class="header-img" src="assets/header.png" alt="Header">
+    </section>
+
+    <section id="tentangkami" class="bg-dua text-white">
+        <div class="container">
+            <h2 class="text-center mb-4 pt-5">Tentang Kami</h2>
+
+             <div class="row align-item-center">
+            <!-- Untuk Teksnya -->
+                <div class="col-md-8 mb-5">
+                    <p style="text-align:justify;">Selamat datang di Techno Preneur, lembaga kursus dan pelatihan yang berfokus pada pengembangan keterampilan teknologi dan dunia kerja digital masa kini.
+Kami hadir untuk membantu generasi muda menguasai kemampuan praktis di bidang teknologi informasi, desain kreatif, jaringan komputer, dan administrasi perkantoran agar siap bersaing di dunia industri maupun dunia kerja profesional.
+Dengan metode pembelajaran yang modern, praktis, dan berbasis project, Techno Preneur memberikan pengalaman belajar yang tidak hanya teori, tetapi juga praktik langsung sesuai kebutuhan industri saat ini.
+Program pelatihan kami dirancang untuk pemula hingga tingkat menengah dengan bimbingan instruktur profesional dan materi yang selalu mengikuti perkembangan teknologi terbaru.
+Program Kursus<ul>
+<li>Junior Web Developer – Harga 2500000 – Durasi 60jp (6jp x 10 Pertemuan)</li>
+<li>Junior Graphic Designer – Harga 3000000 – Durasi 60jp (6jp x 10 Pertemuan)</li>
+<li>Junior Network Administrator – Harga 2500000 – Durasi 60jp (6jp x 10 Pertemuan)</li>
+<li>Junior Office Operator – Harga 1800000 – Durasi 60jp (6jp x 10 Pertemuan)</li>
+</ul>
+</p>
+                </div>
+
+        <!-- Untuk Logo -->
+                <div class="col-md-4 mb-5 mb-md-0">
+                    <img src="assets/logo.png" class="-circle logo-img">
+                </div>
+          </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="bg-satu">
+        <div class="container">
+            <div class="row">
+                <h2 class="text-center text-white">Daftar</h2>
+                <!-- Card 1 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jwd.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Web Developer</b></h5>
+                            <p class="card-text">Harga: RP. 2.500.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary text-dark" onclick="Daftar('Junior Web Developer')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jgd.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Graphic Designer</b></h5>
+                            <p class="card-text">Harga: RP. 3.000.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary text-dark" onclick="Daftar('Junior Graphic Designer')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jna.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Network Administrator</b></h5>
+                            <p class="card-text">Harga: RP. 2.500.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary text-dark" onclick="Daftar('Junior Network Administrator')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3 my-3">
+                    <div class="card">
+                        <img src="assets/jop.png" class="card-img">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Junior Office Operator</b></h5>
+                            <p class="card-text">Harga: RP. 1.800.000<br>Durasi 60jp (6jp x 10 Pertemuan)</p>
+                            <button class="btn btn-primary text-dark" onclick="Daftar('Junior Office Operator')">Daftar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="bg-dua text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 my-5">
+                    <div class="info-area">
+                        <h2>Kontak Kami</h2>
+                        <p>Alamat: Jl. Teknologi Digital No. 88 Kecamatan Cempaka Putih Jakarta Pusat 10510 Indonesia</p>
+                        <p>Email: info@technopreneur.id</p>
+                        <p>Telepon: +62 821-4567-8899</p>
+                        <p>Browser: www.technopreneur.id</p>
+                    </div>
+                </div>
+
+                 <div class="col-md-4 my-5">
+                    <div class="info-area">
+                        <h2>Jam Operator</h2>
+                        <ul>
+                            <li>Senin - Jumat : 08.00 - 20.00 WIB </li>
+                            <li>Sabtu : 09.00 - 17.00 WIB </li>
+                            <li>Minggu & Hari Libur Nasional : Tutup </li>
+                        </ul>
+
+                        <h2>Sosial Media</h2>
+                        <p><i class="bi bi-facebook text-info"></i> Techno Preneur Indonesia </p>
+                        <p><i class="bi bi-youtube text-danger"></i> Techno Preneur Oficial </p>
+                        <p><i class="bi bi-instagram text-danger"></i> @Techno Preneur  </p>
+                    </div>
+                </div>
+
+                 <div class="col-md-4 my-5">
+                    <div class="map-area">
+                       <h2>Maps</h2>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15866.720869311004!2d106.8586629616929!3d-6.173551167671938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5007f2963bb%3A0x64c6a6995ab5ac96!2sPT.%20Pongo%20Technology%20Indonesia!5e0!3m2!1sen!2sid!4v1778486115436!5m2!1sen!2sid" 
+                            allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer style="background-color: #000645;" class="text-white py-4">
+    <div class="container text-center">
+        <p class="mb-1">&copy; 2026 TECHNO PRENUER</p>
+        <p class="mb-0">SMK Dinamika Pembangunan 2 Jakarta</p>
+    </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+
+</body>
+</html>

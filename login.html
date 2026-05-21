@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web UKK-Fnada John Ryan</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <nav style="background-color: #000645" class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            Techno Preneur
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="index.html#beranda">Beranda</a>
+                    <a class="nav-link text-white" href="index.html#tentangkami">Tentang Kami</a>
+                    <a class="nav-link text-white" href="index.html#layanan">Daftar Sertifikasi</a>
+                    <a class="nav-link text-white" href="index.html#kontak">Kontak</a>
+                    <a href="login.html" class="btn btn-primary text-dark">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+<!-- Formulir Login -->
+<section class="login-section d-flex align-items-center">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+
+             <!-- FORM -->
+            <div class="col-md-5">
+                <div class="login-card p-4 shadow">
+                  <div class="form-header bg-primary text-dark">
+                    <h3 class="text-center">Login Here</h3>
+                </div>
+
+                    <form id="formLogin">
+                        <div class="mb-3 text-white">
+                            <label></label>
+                            <input type="email" id="email" class="form-control" placeholder="Nomor Telepon">
+                        </div>
+
+                        <div class="mb-3">
+                            <label></label>
+                            <input type="password" id="password" class="form-control" placeholder="password">
+                        </div>
+
+                        <button class="btn btn-primary text-dark" onclick="login()">Login</button>                           
+
+                        <p class="mt-3 text-white">
+                            Apakah belum punya akun? <br><a class="text-white" href="registasi.html">Registasi</a>
+                        </p>
+                        
+                        <div class="mt-4"></div>
+                        <p class="text-white">Atau Login Dengan:</p>
+                            <a href="https:www/instagram/login" class="text-danger fs-3 me-3">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                           
+                            <a href="https:www/facebook/login" class="text-info fs-3 me-3">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                        </div>
+                        
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+            <!-- GAMBAR -->
+            <div class="col-md-5 text-center">
+                <h1 class="text-primary">Techno Prenuer Login </h1>
+                <img src="assets/logo.png" class="logo-login">
+            </div>
+</section>
+
+<footer style="background-color: #000645;" class="text-white py-4">
+    <div class="container text-center">
+        <p class="mb-1">&copy; 2026 TECHNO PRENEUR</p>
+        <p class="mb-0">SMK Dinamika Pembangunan 2 Jakarta</p>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/login.js"></script>
+
+
+</body>
+</html>
